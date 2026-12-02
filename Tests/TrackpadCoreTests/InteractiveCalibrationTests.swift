@@ -10,7 +10,7 @@ final class InteractiveCalibrationTests: XCTestCase {
         let transform = try PadTransform.calibrating(points, layout: .left)
         let actual = Array(ordered[1...2]).map(transform.apply)
         XCTAssertEqual(actual[0].x, KeypadLayout.left.center(of: "×").x, accuracy: 1e-8)
-        XCTAssertEqual(actual[1].y, KeypadLayout.left.center(of: "−").y, accuracy: 1e-8)
+        XCTAssertEqual(actual[1].y, KeypadLayout.left.center(of: "fn").y, accuracy: 1e-8)
     }
     func testFourStartsImmediatelyAndLocksIDsWhileDragging() {
         var gesture = InteractiveCalibrationGesture()

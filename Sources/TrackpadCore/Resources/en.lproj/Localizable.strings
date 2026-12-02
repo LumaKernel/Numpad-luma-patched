@@ -40,7 +40,7 @@
 "On touch down" = "On touch down";
 "Operator Position" = "Operator Position";
 "Overlay Position" = "Overlay Position";
-"Place four fingers together. The middle two align with × and − from left to right, adjusting position, rotation, and scale to match their key centers." = "Place four fingers together. The middle two align with × and − from left to right, adjusting position, rotation, and scale to match their key centers.";
+"Place four fingers together. The middle two align with × and fn from left to right, adjusting position, rotation, and scale to match their key centers." = "Place four fingers together. The middle two align with × and fn from left to right, adjusting position, rotation, and scale to match their key centers.";
 "Please allow Accessibility access again." = "Please allow Accessibility access again.";
 "Press Esc to exit" = "Press Esc to exit";
 "Press modifiers together, or modifier + key…" = "Press modifiers together, or modifier + key…";
@@ -75,7 +75,7 @@
 "Allow Accessibility access" = "Allow Accessibility access";
 "Back" = "Back";
 "Choose a keyboard shortcut to toggle the keypad on and off." = "Choose a keyboard shortcut to toggle the keypad on and off.";
-"Choose a side for ⌫ ÷ × − + ↵. You can change it in Settings anytime." = "Choose a side for ⌫ ÷ × − + ↵. You can change it in Settings anytime.";
+"Choose a side for ⌫ ÷ × fn + ↵. You can change it in Settings anytime." = "Choose a side for ⌫ ÷ × fn + ↵. You can change it in Settings anytime.";
 "Click Open System Settings" = "Click Open System Settings";
 "Continue" = "Continue";
 "Current shortcut" = "Current shortcut";

@@ -67,7 +67,7 @@ The setup guide opens automatically on first launch. Completion or dismissal sav
 - The center detent for `5` uses an ellipse in key-relative coordinates: entry radius 3.5%, exit radius 5.5%. This hysteresis avoids repeated haptics from boundary noise. Landing directly at the center and lifting off are not crossing events.
 - Pressure-zero clicks during or within 250 ms of trackpad contact are classified as tap-to-click and blocked. Physical click down/drag/up are paired and allowed while cancelling the current numeric tap.
 - A new confirmed input cancels the previous highlight clear task. Highlighting turns on immediately, stays for 160 ms after the latest input, then fades over 80 ms. Reduce Motion disables the fade.
-- Three-finger calibration uses `4·5·6`, anchoring `5` to the middle finger. Four-finger calibration uses the middle contacts at `×·−`. Both preserve key proportions through translation, rotation, and uniform scale.
+- Three-finger calibration uses `4·5·6`, anchoring `5` to the middle finger. Four-finger calibration uses the middle contacts at `×·fn`. Both preserve key proportions through translation, rotation, and uniform scale.
 
 ## DMG releases
 

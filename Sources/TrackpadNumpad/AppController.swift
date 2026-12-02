@@ -25,6 +25,9 @@ final class AppController: NSObject, ObservableObject, NSApplicationDelegate, NS
         }
     }
     @Published private(set) var highlighted: UInt16?
+    @Published private(set) var padMode = PadMode.numeric {
+        didSet { recognizer.mode = padMode }
+    }
     @Published private(set) var lastKey = "—"
     @Published private(set) var touches: [Touch] = []
     @Published private(set) var overlaySnapPreview: OverlaySnapResult?
@@ -268,6 +271,7 @@ final class AppController: NSObject, ObservableObject, NSApplicationDelegate, NS
         generation += 1
         let session = generation
         recognizer.reset()
+        padMode = .numeric
         centerFeedback.reset()
         calibrationGesture.reset()
         // Ignore the click/finger used to enable the mode, including delayed framework frames.
@@ -312,7 +316,10 @@ final class AppController: NSObject, ObservableObject, NSApplicationDelegate, NS
             let confirmedKey = self.recognizer.process(logicalTouches, at: timestamp)
             if self.hapticTouchDown && self.recognizer.beganKey != nil { self.playHaptic() }
             if let key = confirmedKey {
-                self.input.send(key)
+                switch key.action {
+                case .press: self.input.send(key)
+                case .toggleFunctionMode: self.padMode = self.padMode.toggled
+                }
                 if self.hapticInputConfirmed { self.playHaptic() }
                 self.lastKey = key.label
                 self.showKeyHighlight(key.id)
@@ -348,6 +355,7 @@ final class AppController: NSObject, ObservableObject, NSApplicationDelegate, NS
         input.stop()
         stream?.stop(); stream = nil
         recognizer.reset(); centerFeedback.reset(); calibrationGesture.reset(); clearKeyHighlight(); touches = []
+        padMode = .numeric
         previewRevision += 1
         activationInput = nil
         hideOverlay()
@@ -377,6 +385,7 @@ final class AppController: NSObject, ObservableObject, NSApplicationDelegate, NS
     private func resetInputState() {
         calibrationTracking = false; calibrationBaseline = nil
         recognizer = AnchoredTapRecognizer(layout: controlSide)
+        padMode = .numeric
         recognizer.confirmAtLiftOff = confirmAtLiftOff
         recognizer.reset(waitForLift: !touches.isEmpty)
         centerFeedback = CenterCrossingFeedback(layout: controlSide)

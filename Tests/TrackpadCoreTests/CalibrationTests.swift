@@ -11,7 +11,7 @@ final class CalibrationTests: XCTestCase {
     private var four: [Touch] { [touch(1, 0.1, 0.2), touch(2, 0.4, 0.3), touch(3, 0.6, 0.5), touch(4, 0.9, 0.3)] }
 
     func testLeftLayoutSeparatesOperationsAndAllNumbers() {
-        let rows = [["⌫", "÷", "7", "8", "9"], ["×", "−", "4", "5", "6"],
+        let rows = [["⌫", "÷", "7", "8", "9"], ["×", "fn", "4", "5", "6"],
                     ["+", "↵", "1", "2", "3"], ["+", "↵", "0", "0", "."]]
         for row in 0..<4 {
             for col in 0..<5 {
@@ -84,7 +84,7 @@ final class CalibrationTests: XCTestCase {
             let fitted = try PadTransform.calibrating([source[3], source[1], source[0], source[2]], layout: layout)
             XCTAssertTrue(fitted.isSimilarity)
             assertPoint(fitted.apply(source[1]), layout.center(of: "×"))
-            assertPoint(fitted.apply(source[2]), layout.center(of: "−"))
+            assertPoint(fitted.apply(source[2]), layout.center(of: "fn"))
         }
     }
 

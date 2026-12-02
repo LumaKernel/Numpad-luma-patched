@@ -149,7 +149,9 @@ final class InputService {
         let source = CGEventSource(stateID: .privateState)
         for isDown in [true, false] {
             let event = CGEvent(keyboardEventSource: source, virtualKey: key.keyCode, keyDown: isDown)
-            event?.flags = key.keyCode == 51 ? [] : .maskNumericPad
+            // Function keys carry no flags: posted at the HID level they reach the focused app
+            // (e.g. games) as plain F-keys instead of being remapped to media keys.
+            event?.flags = (key.keyCode == 51 || key.isFunctionKey) ? [] : .maskNumericPad
             event?.post(tap: .cghidEventTap)
         }
     }

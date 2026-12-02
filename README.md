@@ -73,7 +73,7 @@ Choose **Settings → Haptics** to decide which interactions you want to feel.
 
 Enable **Settings → Experimental → Calibrate with Finger Positions** to move, rotate, and scale the layout with three fingers. The middle finger anchors `5`; the outer fingers set the angle and scale.
 
-Optional four-finger calibration aligns the middle two fingers with `×` and `−`. Calibration is saved separately for left and right operator layouts, and can be kept between sessions or reset at any time. It is off by default.
+Optional four-finger calibration aligns the middle two fingers with `×` and `fn`. Calibration is saved separately for left and right operator layouts, and can be kept between sessions or reset at any time. It is off by default.
 
 Calibration blocks conflicting macOS gestures and temporarily suspends trackpad/scroll zoom settings while active, restoring the previous values when the mode ends. Large adjustments can move keys beyond the trackpad area.
 

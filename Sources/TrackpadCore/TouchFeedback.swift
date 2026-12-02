@@ -77,6 +77,11 @@ public struct AnchoredTapRecognizer {
         set { tap.confirmAtLiftOff = newValue }
     }
 
+    public var mode: PadMode {
+        get { tap.mode }
+        set { tap.mode = newValue }
+    }
+
     public mutating func cancelCurrentTap() { tap.reset(waitForLift: true); beganKey = nil }
 
     public mutating func reset(waitForLift: Bool = false) {

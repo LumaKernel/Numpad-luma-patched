@@ -40,7 +40,7 @@
 "On touch down" = "손가락을 댈 때";
 "Operator Position" = "조작키 위치";
 "Overlay Position" = "오버레이 위치";
-"Place four fingers together. The middle two align with × and − from left to right, adjusting position, rotation, and scale to match their key centers." = "네 손가락을 동시에 대면 가운데 두 손가락을 왼쪽부터 ×·−에 맞춥니다. 두 키의 중앙이 손가락에 오도록 이동·회전·균일한 크기 조절을 적용합니다.";
+"Place four fingers together. The middle two align with × and fn from left to right, adjusting position, rotation, and scale to match their key centers." = "네 손가락을 동시에 대면 가운데 두 손가락을 왼쪽부터 ×·fn에 맞춥니다. 두 키의 중앙이 손가락에 오도록 이동·회전·균일한 크기 조절을 적용합니다.";
 "Please allow Accessibility access again." = "손쉬운 사용 권한을 다시 허용해 주세요.";
 "Press Esc to exit" = "Esc로 해제";
 "Press modifiers together, or modifier + key…" = "보조키를 함께 누르거나, 보조키 + 키를 누르세요…";
@@ -75,7 +75,7 @@
 "Allow Accessibility access" = "손쉬운 사용 허용";
 "Back" = "뒤로";
 "Choose a keyboard shortcut to toggle the keypad on and off." = "숫자판을 켜고 끌 키보드 단축키를 선택하세요.";
-"Choose a side for ⌫ ÷ × − + ↵. You can change it in Settings anytime." = "⌫ ÷ × − + ↵ 키를 둘 위치를 고르세요. 설정에서 언제든 바꿀 수 있어요.";
+"Choose a side for ⌫ ÷ × fn + ↵. You can change it in Settings anytime." = "⌫ ÷ × fn + ↵ 키를 둘 위치를 고르세요. 설정에서 언제든 바꿀 수 있어요.";
 "Click Open System Settings" = "시스템 설정 열기를 누르세요";
 "Continue" = "계속";
 "Current shortcut" = "현재 단축키";

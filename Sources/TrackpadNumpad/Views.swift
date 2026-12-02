@@ -20,6 +20,7 @@ struct KeypadView: View {
     var highlighted: UInt16?
     var compact = false
     var layout: KeypadLayout = .left
+    var mode: PadMode = .numeric
 
     var body: some View {
         GeometryReader { geometry in
@@ -27,7 +28,7 @@ struct KeypadView: View {
             let width = (geometry.size.width - gap * CGFloat(PadKey.columnCount - 1)) / CGFloat(PadKey.columnCount)
             let height = (geometry.size.height - gap * CGFloat(PadKey.rowCount - 1)) / CGFloat(PadKey.rowCount)
             ZStack(alignment: .topLeading) {
-                ForEach(layout.keys) { key in
+                ForEach(layout.keys(in: mode)) { key in
                     let active = highlighted == key.id
                     let operation = key.isOperation
                     RoundedRectangle(cornerRadius: compact ? 7 : 10)
@@ -70,7 +71,7 @@ struct GuideView: View {
 
                 ZStack(alignment: .topLeading) {
                     // Keypad positioned inside the region area
-                    KeypadView(highlighted: model.highlighted, compact: true, layout: model.controlSide)
+                    KeypadView(highlighted: model.highlighted, compact: true, layout: model.controlSide, mode: model.padMode)
                         .transformEffect(model.effectiveTransform.inverse.screenTransform(size: CGSize(width: rw, height: rh)))
                         .frame(width: rw, height: rh)
                         .offset(x: rx, y: ry)
@@ -429,7 +430,7 @@ struct SettingsView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Toggle(L("Enable Four-Finger Calibration"), isOn: $model.fourFingerCalibration)
                             .toggleStyle(.switch).tint(mint)
-                        Text(L("Place four fingers together. The middle two align with × and − from left to right, adjusting position, rotation, and scale to match their key centers."))
+                        Text(L("Place four fingers together. The middle two align with × and fn from left to right, adjusting position, rotation, and scale to match their key centers."))
                             .font(.system(size: 12)).foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }

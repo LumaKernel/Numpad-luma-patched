@@ -40,7 +40,7 @@
 "On touch down" = "指を置いた時";
 "Operator Position" = "操作キーの位置";
 "Overlay Position" = "オーバーレイの位置";
-"Place four fingers together. The middle two align with × and − from left to right, adjusting position, rotation, and scale to match their key centers." = "4本の指を同時に置きます。中央の2本が左から×・−に揃い、位置・回転・スケールがキーの中心に合うよう調整されます。";
+"Place four fingers together. The middle two align with × and fn from left to right, adjusting position, rotation, and scale to match their key centers." = "4本の指を同時に置きます。中央の2本が左から×・fnに揃い、位置・回転・スケールがキーの中心に合うよう調整されます。";
 "Please allow Accessibility access again." = "アクセシビリティを再度許可してください。";
 "Press Esc to exit" = "Esc で解除";
 "Press modifiers together, or modifier + key…" = "修飾キーを同時に押すか、修飾キー + キーを押してください…";
@@ -75,7 +75,7 @@
 "Allow Accessibility access" = "アクセシビリティを許可";
 "Back" = "戻る";
 "Choose a keyboard shortcut to toggle the keypad on and off." = "キーパッドのオン・オフを切り替えるキーボードショートカットを選んでください。";
-"Choose a side for ⌫ ÷ × − + ↵. You can change it in Settings anytime." = "⌫ ÷ × − + ↵ キーを置く側を選んでください。設定でいつでも変更できます。";
+"Choose a side for ⌫ ÷ × fn + ↵. You can change it in Settings anytime." = "⌫ ÷ × fn + ↵ キーを置く側を選んでください。設定でいつでも変更できます。";
 "Click Open System Settings" = "「システム設定を開く」をクリック";
 "Continue" = "続ける";
 "Current shortcut" = "現在のショートカット";

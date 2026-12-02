@@ -127,7 +127,7 @@ public struct PadTransform: Codable, Equatable, Sendable {
                 tx: sorted[1].x - outer.a * center.x - outer.b * center.y,
                 ty: sorted[1].y - outer.c * center.x - outer.d * center.y)
         case 4:
-            placement = try similarity(source: ["×", "−"].map { layout.center(of: $0) }, target: Array(sorted[1...2]))
+            placement = try similarity(source: ["×", "fn"].map { layout.center(of: $0) }, target: Array(sorted[1...2]))
         default: throw CalibrationError.invalidPoints
         }
         // Fit displayed key centers to physical fingers, then invert for input.

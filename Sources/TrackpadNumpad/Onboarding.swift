@@ -488,7 +488,7 @@ private struct LayoutStep: View {
     var body: some View {
         VStack(spacing: 32) {
             StepTitle(eyebrow: L("LAYOUT"), title: L("Which side feels right?"),
-                      subtitle: L("Choose a side for ⌫ ÷ × − + ↵. You can change it in Settings anytime."))
+                      subtitle: L("Choose a side for ⌫ ÷ × fn + ↵. You can change it in Settings anytime."))
             HStack(spacing: 22) {
                 LayoutCard(layout: .left, title: L("Left"), selected: app.controlSide == .left) { app.controlSide = .left }
                 LayoutCard(layout: .right, title: L("Right"), selected: app.controlSide == .right) { app.controlSide = .right }
